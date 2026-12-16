@@ -1,0 +1,9 @@
+Coloca aquí las fotos de cuando eran amigos.
+
+Ejemplos:
+- 1.jpg
+- 2.jpg
+- 3.jpg
+- 4.jpg
+
+Luego actualiza las rutas en script.js si usas otros nombres.

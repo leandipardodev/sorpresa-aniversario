@@ -1,0 +1,4 @@
+Pon tus stickers aquí (png, gif, webp, jpg).
+
+Luego agrega los nombres en el arreglo "stickers" de inicio.html.
+Ejemplo: "stickers/mi-sticker.png"

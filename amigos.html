@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prueba suerte - Feliz 1 Año, Nu</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="page-timeline">
+  <div class="ambient ambient-a"></div>
+  <div class="ambient ambient-b"></div>
+
+  <header class="page-header">
+    <a class="back-link" href="historia.html">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M19 12H5m0 0l5-5m-5 5l5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span>Volver</span>
+    </a>
+  </header>
+
+  <main class="timeline-page">
+    <section class="historia">
+      <div class="section-head">
+        <p class="eyebrow section-eyebrow"><span class="eyebrow-line"></span>Cartas del tarot<span class="eyebrow-line"></span></p>
+        <h1 class="section-title">Prueba suerte <span class="accent-static">acá</span></h1>
+        <p class="section-sub">Tocá el botón y acordate de un recuerdo juntos.</p>
+      </div>
+
+      <div class="suerte-shell">
+        <div class="suerte-card" id="suerte-card" aria-live="polite">
+          <div class="suerte-card-top">
+            <p class="suerte-card-label" id="suerte-label">Recuerdo</p>
+            <p class="suerte-rareza" id="suerte-rareza"></p>
+          </div>
+          <div class="suerte-photo-wrap">
+            <img class="suerte-photo" id="suerte-photo" src="fotos/recuerdos/images (4).jpg" alt="Recuerdo">
+            <div class="suerte-photo-placeholder" id="suerte-placeholder" style="display:none">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 7a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V7Z" stroke="currentColor" stroke-width="1.5"/><path d="M8.5 11.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3ZM4 16l4.2-4.2a1 1 0 0 1 1.4 0L12 14.2l1.9-1.9a1 1 0 0 1 1.4 0L20 17" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <span>Agrega tu foto aquí</span>
+            </div>
+          </div>
+          <h2 class="suerte-title" id="suerte-title">Tu recuerdo aparecerá aquí</h2>
+          <p class="suerte-text" id="suerte-text">Presiona el botón para sacar una carta al azar.</p>
+        </div>
+
+        <button class="btn-primary suerte-btn" id="suerte-btn" type="button">
+          <span>Prueba suerte acá</span>
+        </button>
+
+        <div class="suerte-picker" id="suerte-picker" hidden>
+          <p class="suerte-picker-title">Ya viste todos los recuerdos. Deslizá para verlos todos:</p>
+          <div class="suerte-picker-list" id="suerte-picker-list"></div>
+        </div>
+
+        <div class="suerte-all" id="suerte-all" hidden></div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js?v=3"></script>
+</body>
+</html>
